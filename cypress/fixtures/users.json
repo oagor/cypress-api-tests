@@ -1,0 +1,10 @@
+{
+  "newUser": {
+    "firstName": "Anna",
+    "surName": "Test"
+  },
+  "updatedUser": {
+    "firstName": "Anna2",
+    "surName": "Test2"
+  }
+}
